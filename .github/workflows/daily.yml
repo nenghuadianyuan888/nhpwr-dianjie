@@ -52,5 +52,7 @@ jobs:
             echo "no changes"
           else
             git commit -m "daily: $TODAY (+10 技术资讯，重建站点)"
-            git push
+            git push origin HEAD:main
+            # GitHub Pages 由 gh-pages 分支提供（首次推送 gh-pages 时自动开通），同步镜像
+            git push origin HEAD:gh-pages --force
           fi
