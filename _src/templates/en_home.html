@@ -1,0 +1,92 @@
+{% extends "en_base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="grid-lines"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">JINAN NENGHUA · ELECTROLYSIS POWER MANUFACTURER</div>
+      <h1>Electrolysis power supplies, <em>sized to your cells</em></h1>
+      <p class="hero-sub">High-frequency IGBT/SiC rectifiers and 6/12/24-pulse thyristor systems from 5 kW to 60 MW:
+        0–1200 V, 5 A–300 kA. Hydrogen, copper foil, chlor-alkali, non-ferrous electrowinning, plating, anodizing and water treatment.</p>
+      <div class="hero-acts">
+        <a class="btn btn-pri" href="{{ base }}/en/products/">Browse {{ total }} product lines</a>
+        <a class="btn btn-ghost" href="{{ base }}/en/contact/">Send your cell data</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>5 kW–60<span> MW</span></b><span>power range</span></div>
+        <div><b>1200<span> V</span></b><span>max DC voltage</span></div>
+        <div><b>300<span> kA</span></b><span>max DC current</span></div>
+        <div><b>24h</b><span>engineering reply</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame"><img src="{{ base }}/assets/img/hero-hall.webp" alt="Electrolysis rectifier production hall at Nenghua, Jinan" width="1600" height="1200" fetchpriority="high"></div>
+      <div class="glass"><b>Standard delivery</b>
+        <ul><li>IGBT high-frequency or 12/24-pulse SCR</li><li>Transformer + rectifier + pure-water cooling</li><li>Ripple ≤0.3%–1% by process</li><li>RS485 / Modbus-TCP / Profinet</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust"><div class="wrap">
+  <div class="item"><span class="ico">◈</span><div><b>Sized from the cell</b><span>Cell voltage × current × margin</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>Verifiable parameters</b><span>Every value tied to a test condition</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>Factory burn-in</b><span>4–8 h at rated load, recorded</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>Spares &amp; response</b><span>Common modules in stock</span></div></div>
+</div></section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">PRODUCTS</div><h2>Product lines</h2>
+        <p>16 electrolysis power supply lines: high-frequency, thyristor, high-current, hydrogen, copper foil, non-ferrous, chlor-alkali, plating, anodizing, electropolishing, pulse/reverse, water treatment, polarization, laboratory, rectifier cabinets and accessories.</p></div>
+      <a class="more" href="{{ base }}/en/products/">All products →</a>
+    </div>
+    <div class="grid-3">
+      {% for it in items %}
+      <a class="cat-card" href="{{ base }}{{ it.url }}">
+        <img src="{{ base }}/assets/img/p/{{ it.img }}.webp" alt="{{ it.name }}" loading="lazy" width="900" height="675">
+        <div class="cc-body"><h3>{{ it.name }}</h3><p>{{ it.desc }}</p><div class="cc-meta">{{ it.tag }}</div></div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">APPLICATIONS</div><h2>Industries we supply</h2>
+        <p>Hydrogen, copper foil, non-ferrous metals, chlor-alkali, electroplating and PCB, anodizing, electropolishing, water treatment, chlorine &amp; disinfection, green energy, laboratories and industrial gases.</p></div>
+      <a class="more" href="{{ base }}/en/applications/">All applications →</a>
+    </div>
+    <div class="grid-3">
+      {% for a in apps %}
+      <a class="feat" href="{{ base }}{{ a.url }}"><div class="n">{{ a.n }}</div><h3>{{ a.name }}</h3><p>{{ a.desc }}</p></a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">WHY NENGHUA</div><h2>What you actually get</h2></div>
+      <a class="more" href="{{ base }}/en/about/">About the factory →</a>
+    </div>
+    <div class="grid-3">
+      <article class="news-card"><span class="nc-cat">Engineering</span><span class="nc-title">Sizing starts from the cell</span><p class="nc-exc">Cell voltage, current and ripple requirement first; topology and cooling second. We ask for the electrolyzer datasheet before quoting a power rating.</p></article>
+      <article class="news-card"><span class="nc-cat">Manufacturing</span><span class="nc-title">Rectifier, transformer and cooling from one supplier</span><p class="nc-exc">Inverse-parallel busbars, phase-shifting transformers, pure-water cooling and DSP control are designed as one system, so interfaces are our responsibility.</p></article>
+      <article class="news-card"><span class="nc-cat">Documentation</span><span class="nc-title">Numbers with conditions attached</span><p class="nc-exc">Efficiency, ripple, power factor and current accuracy are quoted with the load and test conditions, plus factory burn-in records shipped with every unit.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta-strip"><div class="wrap">
+  <div><h2>Send the electrolyzer data, get a configuration in one working day</h2>
+    <p>Cell type, rated and peak voltage/current, ripple requirement, duty, grid and cooling conditions, destination port.</p></div>
+  <div class="acts">
+    <a class="btn btn-pri" href="{{ base }}/en/contact/">Request a quote</a>
+    <a class="btn btn-ghost" href="mailto:{{ eco.email }}">{{ eco.email }}</a>
+  </div>
+</div></section>
+{% endblock %}

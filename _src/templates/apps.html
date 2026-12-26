@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="banner{% if b_img %} b-img-r{% endif %}">
+  <div class="pattern"></div>
+  <div class="wrap bp">
+    <div>
+      <div class="crumb">{% for c in crumb %}{% if not loop.last %}<a href="{{ base }}{{ c.url }}">{{ c.name }}</a><span>/</span>{% else %}<span>{{ c.name }}</span>{% endif %}{% endfor %}</div>
+      <h1>{{ h1 }}</h1>
+      <p class="b-sub">{{ b_sub }}</p>
+      <div class="b-meta">{% for m in b_meta %}<span>{{ m }}</span>{% endfor %}</div>
+    </div>
+    {% if b_img %}<div class="b-img"><img src="{{ base }}/assets/img/b/{{ b_img }}.webp" alt="{{ h1 }}" width="900" height="675"></div>{% endif %}
+  </div>
+</section>
+<div class="layout">
+  <main>
+    <div class="grid-3">
+      {% for s in apps %}
+      <a class="cat-card" href="{{ base }}{{ s.url }}">
+        <img src="{{ base }}/assets/img/p/{{ s.img }}.webp" alt="{{ s.name }}电解电源" loading="lazy" width="900" height="675">
+        <div class="cc-body">
+          <h3>{{ s.name }}</h3>
+          <p>{{ s.desc }}</p>
+          <div class="cc-meta">{{ s.stat }} · 查看应用方案</div>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="prose" style="margin-top:36px">
+      <h2>行业应用方案怎么用</h2>
+      <p>每个应用页给出工艺背景、电源技术参数表、推荐配置、现场痛点与对策、运行效益、验收指标与常见问题。参数区间来自同类槽体与产线的通用配置，
+        具体项目需按槽型、极板面积、电流密度、工艺温度与现场供电条件调整；页面内容可直接用于技术协议初稿。</p>
+      <p>如果您的工艺不在列表中，可提供工艺说明与负载参数，我们按“槽电压—槽电流—纹波—拓扑与冷却”四步给出配置建议。</p>
+    </div>
+  </main>
+  <aside class="aside">
+    <div class="aside-card">
+      <div class="ac-h"><span>按工艺咨询</span></div>
+      <div class="ac-b">
+        <p>提供工艺名称、槽体尺寸、电流密度与运行时长，30 分钟内出初步方案。</p>
+        <div class="aside-tel">{{ co.tel }}</div>
+        <p>{{ co.mobile }}（微信同号）</p>
+        <a class="btn btn-pri" href="{{ base }}/contact/">提交工艺参数</a>
+      </div>
+    </div>
+    <div class="aside-card">
+      <div class="ac-h"><span>热门产品</span></div>
+      <div class="ac-b aside-list">{% for c in foot_cats %}<a href="{{ base }}{{ c.url }}"><span>{{ c.name }}</span></a>{% endfor %}</div>
+    </div>
+  </aside>
+</div>
+{% endblock %}

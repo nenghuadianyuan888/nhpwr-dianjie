@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="grid-lines"></div>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">{{ co.name }} · ELECTROLYSIS POWER</div>
+      <h1>电解电源，<em>按槽型定参数</em></h1>
+      <p class="hero-sub">高频、可控硅、大电流、制氢、铜箔、氯碱与表面处理电源：5 kW–60 MW、6 V–1200 V、10 A–300 kA。
+        每个产品页给出参数表、整流拓扑、选型要点与常见问题，参数可写进技术协议。</p>
+      <div class="hero-acts">
+        <a class="btn btn-pri" href="{{ base }}/products/">查看 16 款电解电源</a>
+        <a class="btn btn-ghost" href="{{ base }}/selection/">按工况选型</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>16</b><span>产品详情页</span></div>
+        <div><b>5 kW–60<span> MW</span></b><span>功率覆盖</span></div>
+        <div><b>300<span> kA</span></b><span>最大输出电流</span></div>
+        <div><b>12</b><span>行业应用方案</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="frame"><img src="{{ base }}/assets/img/hero-hall.webp" alt="济南能华机电电解电源生产车间实拍" width="1600" height="1200" fetchpriority="high"></div>
+      <div class="glass"><b>典型交付</b>
+        <ul><li>IGBT 高频 / 12·24 脉波可控硅</li><li>整流变 + 整流柜 + 纯水冷却成套</li><li>纹波 ≤0.3%–1%（按工艺）</li><li>RS485 / Modbus-TCP / Profinet</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust"><div class="wrap">
+  <div class="item"><span class="ico">◈</span><div><b>按槽核算</b><span>槽电压 × 槽电流 × 余量</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>参数可核验</b><span>每个产品独立参数表</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>出厂满载老化</b><span>4–8 h 记录随货交付</span></div></div>
+  <div class="item"><span class="ico">◈</span><div><b>备件与响应</b><span>常用模块常备库存</span></div></div>
+</div></section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">PRODUCT CENTER</div><h2>产品中心：六大类，16 款电解电源</h2>
+        <p>按技术路线、功率柜体、制氢新能源、有色化工、表面处理、水处理与科研归类；每个产品页给出参数表、结构设计、选型要点、安装维护与 FAQ。</p></div>
+      <a class="more" href="{{ base }}/products/">全部产品 →</a>
+    </div>
+    <div class="grid-3">
+      {% for c in products[:8] %}
+      <a class="cat-card" href="{{ base }}{{ c.url }}">
+        <img src="{{ base }}/assets/img/p/{{ c.img }}.webp" alt="{{ c.name }}" loading="lazy" width="900" height="675">
+        <div class="cc-body"><h3>{{ c.name }}</h3><p>{{ c.desc }}</p>
+          <div class="cc-meta">{{ c.group }} · {{ c.tag }}</div></div>
+      </a>
+      {% endfor %}
+    </div>
+    <div class="kw-tags" style="margin-top:22px">
+      {% for g in groups %}<a href="{{ base }}/products/#{{ g.anchor }}">{{ g.name }}</a>{% endfor %}
+      <a href="{{ base }}/products/thyristor/">可控硅电解电源</a>
+      <a href="{{ base }}/products/high-current/">大电流电解电源</a>
+      <a href="{{ base }}/products/hydrogen/">制氢电源</a>
+      <a href="{{ base }}/products/copper-foil/">铜箔电源</a>
+      <a href="{{ base }}/products/chlor-alkali/">氯碱电解电源</a>
+      <a href="{{ base }}/products/electroplating/">电镀电源</a>
+      <a href="{{ base }}/products/anodizing/">阳极氧化电源</a>
+      <a href="{{ base }}/products/electropolishing/">电解抛光电源</a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">APPLICATIONS</div><h2>行业应用：按工艺给参数</h2>
+        <p>电解水制氢、铜箔、有色冶炼、氯碱、电镀、阳极氧化、电解抛光、水处理、消毒制氯、绿氢、科研中试与电解气体 12 个行业，给出电源配置区间、工艺痛点与验收要点。</p></div>
+      <a class="more" href="{{ base }}/applications/">全部应用 →</a>
+    </div>
+    <div class="grid-3">
+      {% for s in apps %}
+      <a class="feat" href="{{ base }}{{ s.url }}">
+        <div class="n">{{ s.stat }}</div>
+        <h3>{{ s.name }}</h3>
+        <p>{{ s.desc }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">TECH CENTER</div><h2>技术中心：电解电源选型、工艺与运维</h2>
+        <p>按原理科普、选型计算、指标解读、工艺科普、故障维护、技术对比、标准认证、成本经济 8 个方向整理的 {{ stat.tech }} 篇技术文章，每篇给出结论、计算式与参数表。</p></div>
+      <a class="more" href="{{ base }}/tech/">全部技术文章 →</a>
+    </div>
+    <div class="grid-3">
+      {% for c in tech_cats %}
+      <a class="cat-card" href="{{ base }}/tech/cat/{{ c.slug }}/">
+        <img src="{{ base }}/assets/img/p/{{ c.img }}.webp" alt="{{ c.name }}" loading="lazy" width="900" height="675">
+        <div class="cc-body"><h3>{{ c.name }}</h3><p>{{ c.desc }}</p><div class="cc-meta">{{ c.count }} 篇 · 查看全部</div></div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">CASES</div><h2>典型配置案例</h2>
+        <p>{{ case_total }} 个按行业与功率段组织的典型配置参考：制氢、铜箔、有色、氯碱、电镀、氧化、电抛、水处理、科研与离网绿氢。</p></div>
+      <a class="more" href="{{ base }}/cases/">全部案例 →</a>
+    </div>
+    <div class="grid-3">
+      {% for c in cases[:6] %}
+      <article class="news-card">
+        <span class="nc-cat">{{ c.ind }}</span>
+        <a class="nc-title" href="{{ base }}/cases/{{ c.slug }}/">{{ c.title }}</a>
+        <p class="nc-exc">{{ c.desc }}</p>
+        <div class="nc-meta"><span>{{ c.power }}</span><span>{{ c.pol }}</span></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">NEWS</div><h2>新闻资讯：行业动态与每日技术资讯</h2>
+        <p>行业趋势、市场数据、政策标准、技术前沿，以及每天 10 篇电解电源选型、工艺与运维干货。</p></div>
+      <a class="more" href="{{ base }}/news/">全部资讯 →</a>
+    </div>
+    <div class="grid-3">
+      {% for n in news %}
+      <article class="news-card">
+        <span class="nc-cat">{{ n.cat_name }}</span>
+        <a class="nc-title" href="{{ base }}{{ n.url }}">{{ n.title }}</a>
+        <p class="nc-exc">{{ n.excerpt }}</p>
+        <div class="nc-meta"><span>{{ n.date }}</span></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="cta-strip"><div class="wrap">
+  <div>
+    <h2>把槽型与工况发给我们，30 分钟内出选型与报价区间</h2>
+    <p>需要：槽型或槽体尺寸、额定电压/电流、纹波要求、工作制、电源进线与现场环境。</p>
+  </div>
+  <div class="acts">
+    <a class="btn btn-pri" href="tel:{{ co.mobile }}">{{ co.mobile }}</a>
+    <a class="btn btn-ghost" href="mailto:{{ co.email }}">{{ co.email }}</a>
+  </div>
+</div></section>
+{% endblock %}

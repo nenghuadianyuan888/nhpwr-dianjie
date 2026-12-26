@@ -1,0 +1,31 @@
+# Nenghua Electrolysis Power (Jinan Nenghua Electromechanical Equipment Co., Ltd.)
+
+> Electrolysis power supply manufacturer in Jinan, China: 5 kW–60 MW, 0–1200 V, up to 300 kA. High-frequency IGBT/SiC and 6/12/24-pulse thyristor rectifiers for hydrogen, copper foil, chlor-alkali, non-ferrous metals, plating, anodizing, electropolishing and water treatment.
+
+Contact: +86-531-68684888 / 18766446695 (WhatsApp) / 18766446695@163.com
+
+## Products
+- [High-Frequency Electrolysis Power Supply](https://dianjie.nhpwr.com/en/products/high-frequency/)：IGBT / SiC switching
+- [Thyristor Electrolysis Rectifier (6 / 12 / 24-Pulse)](https://dianjie.nhpwr.com/en/products/thyristor/)：6 / 12 / 24-pulse · high power
+- [High-Current Low-Voltage Electrolysis Power Supply](https://dianjie.nhpwr.com/en/products/high-current/)：1,000–100,000 A · low voltage
+- [Hydrogen Electrolyzer Power Supply (Alkaline / PEM / SOEC)](https://dianjie.nhpwr.com/en/products/hydrogen/)：Alkaline · PEM · SOEC
+- [Copper Foil Electrolysis Power Supply (10–50 kA, Ultra-Low Ripple)](https://dianjie.nhpwr.com/en/products/copper-foil/)：5–15 V / 10–50 kA · ultra-low ripple
+- [Non-Ferrous Metal Electrowinning & Refining Rectifier](https://dianjie.nhpwr.com/en/products/nonferrous/)：Copper / zinc / nickel / cobalt / manganese
+- [Chlor-Alkali Membrane Electrolyzer Rectifier (10–60 MW)](https://dianjie.nhpwr.com/en/products/chlor-alkali/)：Membrane caustic soda · 10–60 MW
+- [Electroplating Power Supply (High-Frequency PWM)](https://dianjie.nhpwr.com/en/products/electroplating/)：Multi-stage · Ah counting · PCB & rack plating
+- [Anodizing Power Supply (Sulfuric & Hard Anodizing)](https://dianjie.nhpwr.com/en/products/anodizing/)：Step voltage ramp · 24/100 V
+- [Electropolishing Power Supply](https://dianjie.nhpwr.com/en/products/electropolishing/)：Stainless steel / aluminium / titanium
+- [Electrochemical Water Treatment Power Supply](https://dianjie.nhpwr.com/en/products/water-treatment/)：Electrocoagulation · Electro-oxidation · Reversing
+- [Pulse / Periodic Reverse Electrolysis Power Supply](https://dianjie.nhpwr.com/en/products/pulse-reverse/)：Double pulse · periodic reverse · low ripple
+- [Polarization Power Supply (Anti-Corrosion for Idle Electrolyzers)](https://dianjie.nhpwr.com/en/products/polarization/)：Standby anti-reverse current · low current
+- [Programmable Laboratory Electrolysis Power Supply](https://dianjie.nhpwr.com/en/products/lab/)：Programmable · high resolution · SCPI
+- [Electrolysis Rectifier Cabinet (Turnkey Integration)](https://dianjie.nhpwr.com/en/products/rectifier-cabinet/)：Turnkey cabinet · air/water cooled · IP54
+- [Electrolysis Power Accessories: Transformers, Cooling & Controls](https://dianjie.nhpwr.com/en/products/accessories/)：Rectifier transformer · pure-water cooling · control
+
+## Pages
+- Home https://dianjie.nhpwr.com/en/
+- Products https://dianjie.nhpwr.com/en/products/
+- Applications https://dianjie.nhpwr.com/en/applications/
+- About https://dianjie.nhpwr.com/en/about/
+- Contact https://dianjie.nhpwr.com/en/contact/
+- Sitemap https://dianjie.nhpwr.com/sitemap-en.xml

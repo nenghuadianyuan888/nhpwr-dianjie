@@ -1,0 +1,118 @@
+# 济南能华机电设备有限公司 · 电解电源
+
+> 电解电源垂直站（dianjie.nhpwr.com）：电解电源、电解整流器、制氢电源、铜箔/氯碱/有色/电镀/氧化电源的选型、参数、方案与行业资讯。覆盖 16 款产品、12 个行业应用、24 个配置案例、258 篇技术文章、1051 篇资讯、76 组 FAQ。
+
+联系方式：0531-68684888 / 18766446695（微信同号） / +8618766446695 / 18766446695@163.com / 济南市高新区联合财富广场1号楼1506
+
+公司：济南能华机电设备有限公司；英文名：Nenghua Electrolysis Power。
+
+## 产品（16 款）
+- [高频电解电源](https://dianjie.nhpwr.com/products/high-frequency/)：IGBT / SiC 高频开关；输出范围：0–1000V（可定制至 1500V）、5A–20000A、5kW–1MW
+- [可控硅电解电源](https://dianjie.nhpwr.com/products/thyristor/)：6 / 12 / 24 脉波 · 大功率；输出范围：直流 0–1200V、1kA–300kA、单机 0.3–60MW
+- [大功率低压大电流电解电源](https://dianjie.nhpwr.com/products/high-current/)：1000A–100000A · 低电压；输出范围：6–120V、1000A–100000A、单柜 100kW–3MW，系统可至 30MW+
+- [制氢电源](https://dianjie.nhpwr.com/products/hydrogen/)：碱性 / PEM / SOEC 电解槽；适配槽型：碱性 ALK（50–500V/5–30kA）、PEM（50–300V/2–20kA）、SOEC（高温堆）
+- [电解铜箔电源](https://dianjie.nhpwr.com/products/copper-foil/)：5–15V / 10–50kA · 超低纹波；输出规格：5–15V（可到 24V）、10kA–50kA、单柜 150kW–1.5MW，多柜并联
+- [有色金属电解电源](https://dianjie.nhpwr.com/products/nonferrous/)：铜 / 锌 / 镍 / 钴 / 锰；输出范围：直流 60–800V、5–60kA、单系列 1–30 MW
+- [氯碱电解电源](https://dianjie.nhpwr.com/products/chlor-alkali/)：离子膜烧碱 · 10–60MW；输出范围：直流 300–900V（可到 1200V）、10–30kA、单系列 5–60 MW
+- [电镀电源](https://dianjie.nhpwr.com/products/electroplating/)：高频 PWM · 多段镀 · 安时计；输出范围：0–12V / 0–24V / 0–48V，50A–5000A，单机 1–100 kW
+- [阳极氧化电源](https://dianjie.nhpwr.com/products/anodizing/)：硫酸 / 硬质氧化 · 阶梯升压；输出范围：0–24V（普通氧化）/ 0–100V（硬质氧化），50A–30000A，5kW–1MW
+- [电解抛光电源](https://dianjie.nhpwr.com/products/electropolishing/)：不锈钢 / 铝 / 钛 · 恒压恒流；输出范围：0–30V（可定制 0–60V）、50A–5000A、1–150 kW
+- [电化学水处理电源](https://dianjie.nhpwr.com/products/water-treatment/)：电絮凝 / 电催化氧化 · 换向；输出范围：0–12V / 0–30V / 0–60V（可定制至 120V），100A–5000A，1–150 kW
+- [脉冲/换向电解电源](https://dianjie.nhpwr.com/products/pulse-reverse/)：双脉冲 / 正负换向 · 低纹波；输出范围：0–30V / 0–60V（可定制 120V）、50A–3000A、1–90 kW
+- [极化电源](https://dianjie.nhpwr.com/products/polarization/)：停机防反极 · 小电流恒流；输出范围：0–30V / 0–100V（可到 300V）、10A–500A、0.5–50 kW
+- [实验室电解电源](https://dianjie.nhpwr.com/products/lab/)：可编程 · 高精度 · 程控接口；输出范围：0–30V/0–60V/0–150V/0–300V，0–50A/0–500A，0.3–30 kW
+- [电解电源柜](https://dianjie.nhpwr.com/products/rectifier-cabinet/)：整柜集成 · 风冷/水冷 · IP54；容量范围：10 kW–5 MW，模块化/整柜/集装箱式
+- [配套与配件](https://dianjie.nhpwr.com/products/accessories/)：整流变 · 水冷 · 控制系统；整流变压器：6/12/24 脉波移相、有载/无载调压、环氧浇注或油浸式
+
+## 行业应用（12 个）
+- [电解水制氢](https://dianjie.nhpwr.com/applications/hydrogen/)：碱性 / PEM / SOEC 电解槽供电方案：50–1500V、1–60kA，纹波 ≤1%、10%–110% 宽功率调节，支持风光波动与 DC1500V 光伏直连。
+- [电解铜箔](https://dianjie.nhpwr.com/applications/copper-foil/)：生箔机 5–15V / 10–50kA 供电：纹波 ≤0.5%（可 ≤0.3%）、稳流 ±0.3%、安时计量与卷长前馈，同相逆并联或 IGBT 高频多模块。
+- [有色金属电解冶炼](https://dianjie.nhpwr.com/applications/nonferrous-metals/)：电解铜、锌、镍、钴、锰的电积与精炼：60–800V、5–60kA、1–30MW，12/24 脉波可控硅 + 有载调压整流变，耐酸雾成套。
+- [氯碱化工](https://dianjie.nhpwr.com/applications/chlor-alkali/)：离子膜烧碱 5–60MW 整流装置：300–900V、10–30kA，24 脉波/2×12 脉波，效率 ≥95%、稳流 ±0.3%、纹波 ≤1–2%，24×365 连续运行。
+- [电镀与PCB](https://dianjie.nhpwr.com/applications/electroplating/)：挂镀、滚镀、PCB 电镀与硬铬：0–24V、50–5000A，高频低纹波 ≤0.5%，多段镀、脉冲/换向、安时计量与产线 PLC 联网。
+- [阳极氧化](https://dianjie.nhpwr.com/applications/anodizing/)：铝型材硫酸氧化与硬质氧化：12–24V / 30–100V、50–30000A，恒流 ±0.5%、阶梯升压、槽温联锁、耐酸雾，可选换向。
+- [电解抛光](https://dianjie.nhpwr.com/applications/electropolishing/)：不锈钢、铝、钛电化学抛光：0–30V / 50–5000A，恒压恒流切换、纹波 ≤1%、定时多段、耐酸雾高温。
+- [电化学水处理](https://dianjie.nhpwr.com/applications/electrochemical-water-treatment/)：电絮凝、电催化氧化、电芬顿、电渗析：0–60V、100–5000A，周期换向防钝化，IP54 防腐，RS485/远程监控。
+- [消毒与制氯](https://dianjie.nhpwr.com/applications/disinfection-chlorine/)：次氯酸钠发生器、电解海水制氯、臭氧发生：3–60V、100–2000A，恒流 ±0.5%、耐盐雾腐蚀、可选换向与远程监控。
+- [新能源与绿氢](https://dianjie.nhpwr.com/applications/green-energy/)：光伏/风电制氢与离网制氢：DC1500V 光伏直连、IGBT 高频宽功率 10%–110%、响应 ≤50ms，配储能/泄放与 EMS 调度接口。
+- [科研与中试](https://dianjie.nhpwr.com/applications/lab-pilot/)：实验室与中试线可编程电源：0–300V、0–500A，1mV/1mA 分辨率，CV/CC/CP、序列编程、SCPI/USB/LAN 程控与数据记录。
+- [电解气体](https://dianjie.nhpwr.com/applications/electrolysis-gas/)：臭氧发生、电解制氟、电解制氧、氢氧气体发生：0–300V、10–1000A，恒流/恒压、低纹波、防腐，可定制波形与频率。
+
+## 典型配置案例（24 个）
+- [1000 Nm³/h 碱性制氢整流电源配置](https://dianjie.nhpwr.com/cases/hydrogen-alk-1000nm3/)：24 脉波可控硅，500V / 11kA
+- [200 kW PEM 制氢高频电源配置](https://dianjie.nhpwr.com/cases/hydrogen-pem-200kw/)：IGBT 高频，120V / 2kA
+- [5 MW 光伏制氢宽功率电源配置](https://dianjie.nhpwr.com/cases/hydrogen-green-pv-5mw/)：IGBT 高频多柜，600V / 9kA
+- [50 Nm³/h 小型碱性制氢电源配置](https://dianjie.nhpwr.com/cases/hydrogen-alk-50nm3/)：IGBT 高频，150V / 2kA
+- [1380mm 生箔机 25kA 铜箔电源配置](https://dianjie.nhpwr.com/cases/copper-foil-1380-25ka/)：同相逆并联 12 脉波，12V / 25kA
+- [1600mm 宽幅生箔机 40kA 铜箔电源配置](https://dianjie.nhpwr.com/cases/copper-foil-1600-40ka/)：IGBT 高频多模块，12V / 40kA
+- [900mm 试验线铜箔电源配置](https://dianjie.nhpwr.com/cases/copper-foil-900-test/)：IGBT 高频，8V / 8kA
+- [电解铜精炼 20kA 系列电源配置](https://dianjie.nhpwr.com/cases/nonferrous-copper-20ka/)：12 脉波可控硅，300V / 20kA
+- [电解锌电积 20kA / 600V 电源配置](https://dianjie.nhpwr.com/cases/nonferrous-zinc-20ka/)：24 脉波可控硅，600V / 20kA
+- [电解镍 10kA 系列电源配置](https://dianjie.nhpwr.com/cases/nonferrous-nickel-10ka/)：12 脉波可控硅，360V / 10kA
+- [20 万吨/年离子膜烧碱 24 脉波整流装置配置](https://dianjie.nhpwr.com/cases/chlor-alkali-20wton/)：24 脉波可控硅，750V / 25kA
+- [10 万吨/年烧碱 12 脉波整流装置配置](https://dianjie.nhpwr.com/cases/chlor-alkali-10wton/)：12 脉波可控硅，600V / 18kA
+- [旧氯碱整流柜改造：控制 + 脉波 + 冷却升级](https://dianjie.nhpwr.com/cases/chlor-alkali-retrofit/)：改造为 24 脉波，600V / 20kA
+- [五金挂镀线 15 槽高频电源配置](https://dianjie.nhpwr.com/cases/electroplating-zincline/)：IGBT 高频，12V / 1000A/槽
+- [PCB 电镀线（VCP 填孔）电源配置](https://dianjie.nhpwr.com/cases/pcb-plating-vcp/)：IGBT 高频 + 脉冲/换向，8V / 1500A/槽
+- [硬铬电镀线 3000A 电源配置](https://dianjie.nhpwr.com/cases/hard-chrome-line/)：IGBT 高频水冷，24V / 3000A
+- [铝型材氧化线 4 槽电源配置](https://dianjie.nhpwr.com/cases/anodizing-profile-line/)：可控硅 12 脉波 + 高频，24V / 12kA/槽
+- [硬质氧化 60V 高频电源配置](https://dianjie.nhpwr.com/cases/hard-anodizing-60v/)：IGBT 高频，60V / 1500A
+- [不锈钢管件电解抛光线电源配置](https://dianjie.nhpwr.com/cases/electropolishing-tube/)：IGBT 高频，30V / 1500A
+- [铝件电解抛光 60V 电源配置](https://dianjie.nhpwr.com/cases/electropolishing-aluminum/)：IGBT 高频，60V / 1000A
+- [电镀园区废水 200m³/d 电絮凝电源配置](https://dianjie.nhpwr.com/cases/wastewater-electrocoag/)：IGBT 高频 + 换向，30V / 1500A
+- [化工废水 300m³/d 电催化氧化电源配置](https://dianjie.nhpwr.com/cases/catalysis-oxidation/)：IGBT 高频，12V / 3000A
+- [PEM 单电池测试台可编程电源配置](https://dianjie.nhpwr.com/cases/lab-pem-single-cell/)：可编程高频，10V / 50A
+- [离网风光制氢集装箱式整流站配置](https://dianjie.nhpwr.com/cases/containerized-offgrid/)：IGBT 高频模块化，400V / 5kA
+
+## 技术中心（8 个方向）
+- [原理科普](https://dianjie.nhpwr.com/tech/cat/principle/)：电解电源工作原理、整流电路、恒流控制与保护（34 篇）
+- [选型计算](https://dianjie.nhpwr.com/tech/cat/selection/)：功率/电流/电压计算、拓扑与冷却方式选择、容量余量（37 篇）
+- [指标解读](https://dianjie.nhpwr.com/tech/cat/index/)：纹波、效率、功率因数、稳流精度、谐波等指标的含义与取值（70 篇）
+- [工艺科普](https://dianjie.nhpwr.com/tech/cat/process/)：制氢、铜箔、氯碱、电镀、氧化、电抛等工艺对电源的要求（42 篇）
+- [故障维护](https://dianjie.nhpwr.com/tech/cat/fault/)：过流、过热、烧管、异响等常见故障的排查与保养（27 篇）
+- [技术对比](https://dianjie.nhpwr.com/tech/cat/compare/)：高频与可控硅、水冷与风冷、脉波数、改造方案对比（21 篇）
+- [标准认证](https://dianjie.nhpwr.com/tech/cat/standard/)：标准规范、能效、谐波限值、防护等级与验收（16 篇）
+- [成本经济](https://dianjie.nhpwr.com/tech/cat/cost/)：设备报价构成、电耗核算、节能收益与投资回收期（11 篇）
+
+## 最新资讯（节选）
+- [绝缘报警怎么排查：从现象到根因（电解电源技术资讯·第960讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-10/)（每日技术资讯，2027-03-31）
+- [铝型材氧化工艺怎么配电解电源（电解电源技术资讯·第959讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-09/)（每日技术资讯，2027-03-31）
+- [看懂整流效率：测试条件比数字更重要（电解电源技术资讯·第958讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-08/)（每日技术资讯，2027-03-31）
+- [手把手算电解电源功率：一个实例讲清（电解电源技术资讯·第957讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-07/)（每日技术资讯，2027-03-31）
+- [备件储备周期与要点（电解电源技术资讯·第956讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-06/)（每日技术资讯，2027-03-31）
+- [空载升压试验的现场操作要点（电解电源技术资讯·第955讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-05/)（每日技术资讯，2027-03-31）
+- [PWM 整流是怎么回事：原理、作用与设计要点（电解电源技术资讯·第954讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-04/)（每日技术资讯，2027-03-31）
+- [温升试验查什么：一文说清（电解电源技术资讯·第953讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-03/)（每日技术资讯，2027-03-31）
+- [备件库存成本怎么算：算账方法与案例（电解电源技术资讯·第952讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-02/)（每日技术资讯，2027-03-31）
+- [水冷 vs 风冷怎么选：对比表与适用场景（电解电源技术资讯·第951讲）](https://dianjie.nhpwr.com/news/daily/d-20270331-01/)（每日技术资讯，2027-03-31）
+- [手把手算槽电压：一个实例讲清（电解电源技术资讯·第950讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-10/)（每日技术资讯，2027-03-30）
+- [防腐蚀维护：延长电源寿命的做法（电解电源技术资讯·第949讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-09/)（每日技术资讯，2027-03-30）
+- [联锁测试怎么做：步骤与注意事项（电解电源技术资讯·第948讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-08/)（每日技术资讯，2027-03-30）
+- [双反星形电路工作原理：图解式说明（电解电源技术资讯·第947讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-07/)（每日技术资讯，2027-03-30）
+- [GB/T 3859 变流器标准要点解读：验收与招标怎么写（电解电源技术资讯·第946讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-06/)（每日技术资讯，2027-03-30）
+- [谐波治理投资：一笔账算清值不值（电解电源技术资讯·第945讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-05/)（每日技术资讯，2027-03-30）
+- [IGBT vs SiC怎么选：对比表与适用场景（电解电源技术资讯·第944讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-04/)（每日技术资讯，2027-03-30）
+- [晶闸管烧管：现场排查清单（电解电源技术资讯·第943讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-03/)（每日技术资讯，2027-03-30）
+- [PCB 电镀电源选型的 5 个关键参数（电解电源技术资讯·第942讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-02/)（每日技术资讯，2027-03-30）
+- [看懂动态响应时间：测试条件比数字更重要（电解电源技术资讯·第941讲）](https://dianjie.nhpwr.com/news/daily/d-20270330-01/)（每日技术资讯，2027-03-30）
+- [24 脉波整流：从电路到工程应用（电解电源技术资讯·第940讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-10/)（每日技术资讯，2027-03-29）
+- [GB/T 4208 防护等级：标准要求与工程落地（电解电源技术资讯·第939讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-09/)（每日技术资讯，2027-03-29）
+- [电解电费占比怎么算：算账方法与案例（电解电源技术资讯·第938讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-08/)（每日技术资讯，2027-03-29）
+- [模块化 vs 一体柜：优缺点、成本与选型建议（电解电源技术资讯·第937讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-07/)（每日技术资讯，2027-03-29）
+- [电源过热的原因分析与处理步骤（电解电源技术资讯·第936讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-06/)（每日技术资讯，2027-03-29）
+- [碱性电解制氢对电源的要求：纹波、电压与纹波之外（电解电源技术资讯·第935讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-05/)（每日技术资讯，2027-03-29）
+- [谐波THDi是什么意思？指标口径与验收方法（电解电源技术资讯·第934讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-04/)（每日技术资讯，2027-03-29）
+- [手把手算整流变压器容量：一个实例讲清（电解电源技术资讯·第933讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-03/)（每日技术资讯，2027-03-29）
+- [水冷系统保养：延长电源寿命的做法（电解电源技术资讯·第932讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-02/)（每日技术资讯，2027-03-29）
+- [DCS 点表联调：调试记录该记什么（电解电源技术资讯·第931讲）](https://dianjie.nhpwr.com/news/daily/d-20270329-01/)（每日技术资讯，2027-03-29）
+
+## 其他栏目
+- 选型中心 https://dianjie.nhpwr.com/selection/
+- 常见问题 https://dianjie.nhpwr.com/faq/
+- 资料下载 https://dianjie.nhpwr.com/download/
+- 案例中心 https://dianjie.nhpwr.com/cases/
+- 关于我们 https://dianjie.nhpwr.com/about/
+- 联系我们 https://dianjie.nhpwr.com/contact/
+- 英文站 https://dianjie.nhpwr.com/en/
+- Sitemap https://dianjie.nhpwr.com/sitemap.xml
+- llms-en.txt https://dianjie.nhpwr.com/llms-en.txt
