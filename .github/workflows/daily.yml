@@ -49,10 +49,18 @@ jobs:
           git config user.email "18766446695@163.com"
           git add -A
           if git diff --cached --quiet; then
-            echo "no changes"
+            HB="_src/logs/heartbeat.json"
+            if [ -f "$HB" ] && grep -q "\"date\":\"$TODAY\"" "$HB"; then
+              echo "no content changes; heartbeat for $TODAY already recorded"
+              exit 0
+            fi
+            echo "no content changes; write daily heartbeat to keep scheduled workflow active"
+            printf '{"date":"%s","workflow":"daily-news","note":"no content changes"}\n' "$TODAY" > "$HB"
+            git add "$HB"
+            git commit -m "chore: daily heartbeat $TODAY"
           else
             git commit -m "daily: $TODAY (+10 技术资讯，重建站点)"
-            git push origin HEAD:main
-            # GitHub Pages 由 gh-pages 分支提供（首次推送 gh-pages 时自动开通），同步镜像
-            git push origin HEAD:gh-pages --force
           fi
+          git push origin HEAD:main
+          # GitHub Pages 由 gh-pages 分支提供（首次推送 gh-pages 时自动开通），同步镜像
+          git push origin HEAD:gh-pages --force
