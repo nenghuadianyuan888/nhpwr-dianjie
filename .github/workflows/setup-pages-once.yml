@@ -1,0 +1,48 @@
+name: setup-pages-once
+
+on:
+  push:
+    paths:
+      - '.github/workflows/setup-pages-once.yml'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Query workflow permission + configure Pages (legacy, main /)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set +e
+          OUT=setup-report.txt
+          : > "$OUT"
+          echo "== workflow default permissions (GET) ==" >> "$OUT"
+          curl -sS -w "\nHTTP %{http_code}\n" -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$REPO/actions/permissions/workflow" >> "$OUT" 2>&1
+          BODY='{"build_type":"legacy","source":{"branch":"main","path":"/"}}'
+          echo "== pages create (POST) ==" >> "$OUT"
+          curl -sS -w "\nHTTP %{http_code}\n" -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$REPO/pages" -d "$BODY" >> "$OUT" 2>&1
+          echo "== pages update (PUT) ==" >> "$OUT"
+          curl -sS -w "\nHTTP %{http_code}\n" -X PUT -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$REPO/pages" -d "$BODY" >> "$OUT" 2>&1
+          echo "== pages get ==" >> "$OUT"
+          curl -sS -w "\nHTTP %{http_code}\n" -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$REPO/pages" >> "$OUT" 2>&1
+          echo "== workflow permissions set write ==" >> "$OUT"
+          curl -sS -w "\nHTTP %{http_code}\n" -X PUT -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/$REPO/actions/permissions/workflow" -d '{"default_workflow_permissions":"write"}' >> "$OUT" 2>&1
+          echo "REPORT DONE"
+
+      - name: Commit report (tests GITHUB_TOKEN push rights)
+        run: |
+          git config user.name "nenghua-bot"
+          git config user.email "18766446695@163.com"
+          git add setup-report.txt
+          git commit -m "chore: pages setup report" || echo "nothing to commit"
+          git push || echo "PUSH FAILED (token may be read-only)"
